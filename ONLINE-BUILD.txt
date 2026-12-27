@@ -1,0 +1,24 @@
+REGEDIT JP — COMPILAÇÃO ONLINE PELO GITHUB ACTIONS
+
+1. Envie este arquivo ZIP para a raiz do repositório GitHub com o nome exato:
+   RegeditJP-Android-OnlineBuild.zip
+
+2. No repositório, crie ou edite:
+   .github/workflows/build.yml
+
+3. Cole o conteúdo do arquivo:
+   RegeditJP-Android/.github/workflows/build.yml
+   (ou use o workflow build.yml incluído no projeto após extrair o ZIP).
+
+4. Salve com Commit changes.
+5. Abra Actions > Build REGEDIT JP APK > Run workflow.
+6. Quando terminar com sucesso, baixe REGEDIT-JP-debug-apk em Artifacts.
+
+O workflow detecta o ZIP na raiz e compila a pasta interna RegeditJP-Android.
+Também aceita o projeto já extraído na raiz ou dentro de RegeditJP-Android.
+
+Se falhar, abra a etapa "Compilar APK de depuração" e procure "What went wrong".
+O comando usa --stacktrace para mostrar detalhes adicionais.
+
+Este app é um painel auxiliar de configurações manuais. Não injeta código,
+não automatiza a mira e não altera o Free Fire.
